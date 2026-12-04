@@ -15,7 +15,7 @@ Final-year Computer Science student at UTEC, Lima.
 
 Building **MySchool**, an AI-powered platform for schools: finance, academics, admissions, communications and wellbeing in one place.
 
-`Next.js` `Expo` `Fastify` `Supabase` `Anthropic SDK` `Google Cloud` `Terraform` `Turborepo`
+<img src="https://go-skill-icons.vercel.app/api/icons?i=nextjs,expo,fastify,supabase,claude,gcp,terraform,turborepo&theme=dark" alt="Next.js, Expo, Fastify, Supabase, Claude, Google Cloud, Terraform, Turborepo" />
 
 ## 📂 Projects
 
@@ -48,22 +48,22 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 ## 🛠️ Tech Stack
 
 **Languages**<br>
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp" alt="TypeScript, JavaScript, Python, Java, C++" /> `SQL`
+<img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,py,java,cpp&theme=dark" alt="TypeScript, JavaScript, Python, Java, C++" />
 
 **Frontend & Mobile**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind" alt="React, Next.js, Astro, Vite, Tailwind CSS" /> `React Native` `Expo` `Radix UI` `TanStack Query` `Zustand`
+<img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,astro,vite,tailwind,reactnative,expo,reactquery,zustand&theme=dark" alt="React, Next.js, Astro, Vite, Tailwind CSS, React Native, Expo, TanStack Query, Zustand" />
 
 **Backend**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,spring,express" alt="Node.js, FastAPI, Spring, Express" /> `Fastify`
+<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,fastify,fastapi,spring,express&theme=dark" alt="Node.js, Fastify, FastAPI, Spring, Express" />
 
 **AI & ML**<br>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv" alt="PyTorch, scikit-learn, OpenCV" /> `Anthropic SDK` `OpenAI SDK` `Agent tooling` `faster-whisper` `Transformers`
+<img src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,pytorch,huggingface,sklearn,opencv&theme=dark" alt="Claude, OpenAI, PyTorch, Hugging Face, scikit-learn, OpenCV" />
 
 **Data**<br>
-<img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,cassandra,mysql" alt="PostgreSQL, Supabase, MongoDB, Cassandra, MySQL" /> `Neo4j` `Airflow` `pandas`
+<img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,supabase,mongodb,cassandra,mysql,neo4j,airflow,pandas&theme=dark" alt="PostgreSQL, Supabase, MongoDB, Cassandra, MySQL, Neo4j, Airflow, pandas" />
 
 **Cloud, DevOps & Testing**<br>
-<img src="https://skillicons.dev/icons?i=aws,gcp,vercel,docker,terraform,githubactions,vitest,jest,sentry" alt="AWS, Google Cloud, Vercel, Docker, Terraform, GitHub Actions, Vitest, Jest, Sentry" /> `Playwright` `pytest`
+<img src="https://go-skill-icons.vercel.app/api/icons?i=aws,gcp,vercel,docker,terraform,githubactions,vitest,jest,playwright,pytest,sentry&theme=dark" alt="AWS, Google Cloud, Vercel, Docker, Terraform, GitHub Actions, Vitest, Jest, Playwright, pytest, Sentry" />
 
 ## 📜 Certifications
 
