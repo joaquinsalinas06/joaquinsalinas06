@@ -1,19 +1,92 @@
-# 💫 About Me
- **Third-year Computer Science student at UTEC**  👨‍💻<br> **Passionate about web development, always exploring the latest technologies.** 🌐
- 
-# 📊 GitHub Stats:
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=joaquinsalinas06&theme=vue-dark&hide_border=false"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Joaquin%20Salinas&fontSize=46&fontColor=ffffff&fontAlignY=36" width="100%" alt="Joaquin Salinas" />
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=2500&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=Software+Developer;CTO+%40+Valinor;Full-Stack+%26+Mobile;Building+with+AI" alt="Software Developer, CTO @ Valinor, Full-Stack and Mobile, Building with AI" />
+
 </div>
 
-# 💻 Tech Stack
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)  ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+I'm a software developer who likes taking products from an empty repo to production: web, mobile, backend and the AI in between.
+Final-year Computer Science student at UTEC, Lima.
 
+## 🚀 Currently
+
+**CTO & Software Developer @ [Valinor](https://www.valinorhq.com)**
+
+Building **MySchool**, an AI-powered platform for schools: finance, academics, admissions, communications and wellbeing in one place.
+
+`Next.js` `Expo` `Fastify` `Supabase` `Anthropic SDK` `Google Cloud` `Terraform` `Turborepo`
+
+## 📂 Projects
+
+**Product**
+
+| Project | What it is |
+|---|---|
+| [schedule-maker](https://github.com/joaquinsalinas06/schedule-maker) · [live](https://schedule-maker-2-0.vercel.app) | Builds clash-free university schedules |
+| [utec-study-hub](https://github.com/joaquinsalinas06/utec-study-hub) | Interactive study platforms for CS courses, with algorithm visualizations |
+| Mure: [backend](https://github.com/joaquinsalinas06/Mure-Backend) · [web](https://github.com/joaquinsalinas06/Mure-Web) | Social platform to share your music taste (Spring Boot + React) |
+| [taskflow](https://github.com/joaquinsalinas06/taskflow) · [live](https://taskflow-manager-snowy.vercel.app) | Task manager with custom priorities and groups |
+
+**AI & Data**
+
+| Project | What it is |
+|---|---|
+| [classai](https://github.com/joaquinsalinas06/classai) | Smart classroom: NFC attendance, sensors, voice and a web dashboard |
+| [music-dna](https://github.com/joaquinsalinas06/music-dna) | Listening analytics with MongoDB, Cassandra, Neo4j and Airflow |
+| [cloud-etl-pipeline](https://github.com/joaquinsalinas06/cloud-etl-pipeline) | Serverless microservices with an ETL pipeline and dashboards |
+| [overcooked-rl-agent](https://github.com/joaquinsalinas06/overcooked-rl-agent) | Agent for a cooperative cooking environment |
+
+**Dev Tools & CS**
+
+| Project | What it is |
+|---|---|
+| [crabbus](https://github.com/joaquinsalinas06/crabbus) | See what every Claude Code subagent is doing: messaging, tokens and cost |
+| [kotlin-compiler](https://github.com/joaquinsalinas06/kotlin-compiler) | Compiler for a Kotlin-like language, written in C++ |
+| [PGM-Index](https://github.com/joaquinsalinas06/PGM-Index) | Learned index data structure in C++ |
+
+## 🛠️ Tech Stack
+
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp" alt="TypeScript, JavaScript, Python, Java, C++" /> `SQL`
+
+**Frontend & Mobile**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind" alt="React, Next.js, Astro, Vite, Tailwind CSS" /> `React Native` `Expo` `Radix UI` `TanStack Query` `Zustand`
+
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,spring,express" alt="Node.js, FastAPI, Spring, Express" /> `Fastify`
+
+**AI & ML**<br>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv" alt="PyTorch, scikit-learn, OpenCV" /> `Anthropic SDK` `OpenAI SDK` `Agent tooling` `faster-whisper` `Transformers`
+
+**Data**<br>
+<img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,cassandra,mysql" alt="PostgreSQL, Supabase, MongoDB, Cassandra, MySQL" /> `Neo4j` `Airflow` `pandas`
+
+**Cloud, DevOps & Testing**<br>
+<img src="https://skillicons.dev/icons?i=aws,gcp,vercel,docker,terraform,githubactions,vitest,jest,sentry" alt="AWS, Google Cloud, Vercel, Docker, Terraform, GitHub Actions, Vitest, Jest, Sentry" /> `Playwright` `pytest`
+
+## 📜 Certifications
+
+- AWS Academy Graduate: AWS Academy Cloud Foundations
+- Postman API Fundamentals Student Expert
+
+## 📊 Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaquinsalinas06&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
+
+<img height="180" src="https://streak-stats.demolab.com/?user=joaquinsalinas06&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joaquinsalinas06&theme=tokyonight&exclude=MDX,TeX,HTML" alt="Repositories per language" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaquinsalinas06/joaquinsalinas06/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/joaquinsalinas06/joaquinsalinas06/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
+</picture>
+
+## 🤝 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquin-salinas-salas/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaquinsalinassalas@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/salinsuwu)
+![Discord](https://img.shields.io/badge/Discord-joaquinsalinas7858-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+
 </div>
-
-## 🌐 Socials
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/joaquinsalinas7858) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/salinsuwu/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/salinsuwu) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/joaquin-mauricio-salinas-salas-a19a90257) 
-
