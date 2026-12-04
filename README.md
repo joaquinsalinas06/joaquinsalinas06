@@ -34,6 +34,7 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 <tr><td width="260"><a href="https://github.com/joaquinsalinas06/music-dna">music-dna</a></td><td width="560">Listening analytics with MongoDB, Cassandra, Neo4j and Airflow</td></tr>
 <tr><td width="260"><a href="https://github.com/joaquinsalinas06/cloud-etl-pipeline">cloud-etl-pipeline</a></td><td width="560">Serverless microservices with an ETL pipeline and dashboards</td></tr>
 <tr><td width="260"><a href="https://github.com/joaquinsalinas06/overcooked-rl-agent">overcooked-rl-agent</a></td><td width="560">Agent for a cooperative cooking environment</td></tr>
+<tr><td width="260">job-radar (in progress, private)</td><td width="560">Job search automation: scores listings with semantic matching and generates tailored LaTeX CVs</td></tr>
 </table>
 
 **Dev Tools & CS**
