@@ -42,7 +42,7 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 <table>
 <tr><td width="260"><a href="https://github.com/joaquinsalinas06/crabbus">crabbus</a></td><td width="560">See what every Claude Code subagent is doing: messaging, tokens and cost</td></tr>
 <tr><td width="260"><a href="https://github.com/joaquinsalinas06/kotlin-compiler">kotlin-compiler</a></td><td width="560">Compiler for a Kotlin-like language, written in C++</td></tr>
-<tr><td width="260"><a href="https://github.com/joaquinsalinas06/PGM-Index">PGM-Index</a></td><td width="560">Learned index data structure in C++</td></tr>
+<tr><td width="260"><a href="https://github.com/joaquinsalinas06/PGM-Index">PGM-Index</a></td><td width="560">Learned index (PGM) vs B+ trees in C++17, static and dynamic, with benchmarks</td></tr>
 </table>
 
 **Team, Freelance & Coursework**
