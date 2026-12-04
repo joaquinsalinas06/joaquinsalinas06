@@ -47,10 +47,10 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 **Team, Freelance & Coursework**
 
 <table>
-<tr><td width="260">Freelance</td><td width="560">Field system for housing risk assessment through a WhatsApp survey flow (Astro, Express, PostgreSQL, OpenAI), plus thematic map dashboards</td></tr>
+<tr><td width="260">Freelance</td><td width="560">Field system for housing risk assessment through a WhatsApp survey flow (Astro, Express, PostgreSQL, OpenAI), plus thematic map dashboards (Angular, Dash, GeoPandas, Redis, Nginx)</td></tr>
 <tr><td width="260">RIMAC Hackathon 2025</td><td width="560">Serverless backend on AWS, built as a team</td></tr>
 <tr><td width="260"><a href="https://github.com/KarTaGo124/Big-Data-Project-I">Big Data pipeline</a></td><td width="560">Spark, Hadoop, Dask and Polars benchmarks on Google Cloud Dataproc, provisioned with Terraform</td></tr>
-<tr><td width="260">ARM pipeline processor</td><td width="560">Pipelined processor designed in Verilog and ARM assembly</td></tr>
+<tr><td width="260"><a href="https://github.com/KarTaGo124/Computer-Architecture-Project">ARM pipeline processor</a></td><td width="560">Pipelined processor designed in Verilog and ARM assembly</td></tr>
 <tr><td width="260">Operating systems</td><td width="560">Systems programming in C on the Selfie educational platform</td></tr>
 <tr><td width="260">Statistics study</td><td width="560">Survey of ~300 UTEC students (1st to 5th term) on entertainment platforms and media, analyzed in R</td></tr>
 </table>
@@ -58,10 +58,10 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 ## 🏗️ Architecture
 
 <table>
-<tr><td width="260">Serverless</td><td width="560">AWS Lambda, API Gateway, DynamoDB, S3</td></tr>
-<tr><td width="260">Microservices</td><td width="560">Independent services per domain entity, with dev, test and prod stages</td></tr>
-<tr><td width="260">Data pipelines</td><td width="560">AWS Glue, Athena, Apache Airflow</td></tr>
-<tr><td width="260">Polyglot persistence</td><td width="560">MongoDB, Cassandra and Neo4j, each for what it does best</td></tr>
+<tr><td width="260">Serverless</td><td width="560">AWS Lambda, API Gateway, DynamoDB, S3<br><a href="https://github.com/joaquinsalinas06/cloud-etl-pipeline">cloud-etl-pipeline</a></td></tr>
+<tr><td width="260">Microservices</td><td width="560">Independent services per domain entity, with dev, test and prod stages<br><a href="https://github.com/joaquinsalinas06/cloud-etl-pipeline">cloud-etl-pipeline</a> · <a href="https://github.com/KarTaGo124/Cloud-Computing-Project-I">cloud computing I</a></td></tr>
+<tr><td width="260">Data pipelines</td><td width="560">AWS Glue, Athena, Apache Airflow<br><a href="https://github.com/joaquinsalinas06/cloud-etl-pipeline">cloud-etl-pipeline</a> · <a href="https://github.com/joaquinsalinas06/music-dna">music-dna</a></td></tr>
+<tr><td width="260">Polyglot persistence</td><td width="560">MongoDB, Cassandra and Neo4j, each for what it does best<br><a href="https://github.com/joaquinsalinas06/music-dna">music-dna</a></td></tr>
 <tr><td width="260">Parallel computing</td><td width="560">MPI and OpenMP</td></tr>
 </table>
 
@@ -71,7 +71,7 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 
 **Also worked with**
 
-<img src="assets/also.svg" width="880" alt="C, C#, Unity, Kotlin, R, MATLAB, ARM Assembly, Verilog, Arduino, MQTT, Spark, Hadoop, MPI, OpenMP" />
+<img src="assets/also.svg" width="880" alt="C, C#, Unity, Kotlin, R, MATLAB, ARM Assembly, Verilog, LaTeX, Bash, Angular, Dash, Flask, Redis, Nginx, Socket.IO, SQLite, Selenium, SonarQube, JUnit, Spark, Hadoop, Dask, Polars, MPI, OpenMP, Arduino, MQTT" />
 
 ## 📜 Certifications
 

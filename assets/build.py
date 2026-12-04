@@ -31,8 +31,9 @@ STACK = [
     ("Testing", "vitest:Vitest jest:Jest playwright:Playwright pytest:pytest"),
 ]
 ALSO = [
-    ("", "c:C cs:C# unity:Unity kotlin:Kotlin r:R matlab:MATLAB assembly:ARM_Assembly verilog:Verilog"),
-    ("", "arduino:Arduino mqtt:MQTT spark:Spark hadoop:Hadoop mpi:MPI openmp:OpenMP"),
+    ("", "c:C cs:C# unity:Unity kotlin:Kotlin r:R matlab:MATLAB assembly:ARM_Assembly verilog:Verilog latex:LaTeX bash:Bash"),
+    ("", "angular:Angular dash:Dash flask:Flask redis:Redis nginx:Nginx socketio:Socket.IO sqlite:SQLite selenium:Selenium sonarqube:SonarQube junit:JUnit"),
+    ("", "spark:Spark hadoop:Hadoop dask:Dask polars:Polars mpi:MPI openmp:OpenMP arduino:Arduino mqtt:MQTT"),
 ]
 
 
@@ -43,7 +44,7 @@ def tile(key, name, x, y):
     svg = subprocess.run(["curl", "-sf", "-m", "60", f"https://{host}/icons?i={key}&theme=dark"],
                          capture_output=True, text=True, check=True).stdout
     if len(svg) < 300:  # no logo available: same tile, short text
-        short = name.split()[-1][:7]
+        short = name.split()[-1][:9]
         print("text tile:", name)
         return (f'<rect x="{x}" y="{y}" width="52" height="52" rx="12" fill="#242938"/>'
                 f'<text x="{x + 26}" y="{y + 31}" class="t">{html.escape(short)}</text>')
