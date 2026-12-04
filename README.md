@@ -34,7 +34,7 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 <tr><td width="260"><a href="https://github.com/joaquinsalinas06/music-dna">music-dna</a></td><td width="560">Listening analytics with MongoDB, Cassandra, Neo4j and Airflow</td></tr>
 <tr><td width="260"><a href="https://github.com/joaquinsalinas06/cloud-etl-pipeline">cloud-etl-pipeline</a></td><td width="560">Serverless microservices with an ETL pipeline and dashboards</td></tr>
 <tr><td width="260"><a href="https://github.com/joaquinsalinas06/overcooked-rl-agent">overcooked-rl-agent</a></td><td width="560">Agent for a cooperative cooking environment</td></tr>
-<tr><td width="260">job-radar (in progress, private)</td><td width="560">Job search automation: scores listings with semantic matching and generates tailored LaTeX CVs</td></tr>
+<tr><td width="260"><a href="https://github.com/joaquinsalinas06/job-radar">job-radar</a> (in progress)</td><td width="560">Job search automation: scores listings with semantic matching and generates tailored LaTeX CVs</td></tr>
 </table>
 
 **Dev Tools & CS**
@@ -63,7 +63,7 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 <tr><td width="260">Microservices</td><td width="560">Independent services per domain entity, with dev, test and prod stages<br><a href="https://github.com/joaquinsalinas06/cloud-etl-pipeline">cloud-etl-pipeline</a> · <a href="https://github.com/KarTaGo124/Cloud-Computing-Project-I">cloud computing I</a></td></tr>
 <tr><td width="260">Data pipelines</td><td width="560">AWS Glue, Athena, Apache Airflow<br><a href="https://github.com/joaquinsalinas06/cloud-etl-pipeline">cloud-etl-pipeline</a> · <a href="https://github.com/joaquinsalinas06/music-dna">music-dna</a></td></tr>
 <tr><td width="260">Polyglot persistence</td><td width="560">MongoDB, Cassandra and Neo4j, each for what it does best<br><a href="https://github.com/joaquinsalinas06/music-dna">music-dna</a></td></tr>
-<tr><td width="260">Parallel computing</td><td width="560">MPI and OpenMP</td></tr>
+<tr><td width="260">Parallel computing</td><td width="560">MPI and OpenMP<br><a href="https://github.com/joaquinsalinas06/parallel-knn-mpi">parallel-knn-mpi</a></td></tr>
 </table>
 
 ## 🛠️ Tech Stack
