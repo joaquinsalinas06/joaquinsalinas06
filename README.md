@@ -44,9 +44,34 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 <tr><td width="260"><a href="https://github.com/joaquinsalinas06/PGM-Index">PGM-Index</a></td><td width="560">Learned index data structure in C++</td></tr>
 </table>
 
+**Team, Freelance & Coursework**
+
+<table>
+<tr><td width="260">Freelance</td><td width="560">Field system for housing risk assessment through a WhatsApp survey flow (Astro, Express, PostgreSQL, OpenAI), plus thematic map dashboards</td></tr>
+<tr><td width="260">RIMAC Hackathon 2025</td><td width="560">Serverless backend on AWS, built as a team</td></tr>
+<tr><td width="260"><a href="https://github.com/KarTaGo124/Big-Data-Project-I">Big Data pipeline</a></td><td width="560">Spark, Hadoop, Dask and Polars benchmarks on Google Cloud Dataproc, provisioned with Terraform</td></tr>
+<tr><td width="260">ARM pipeline processor</td><td width="560">Pipelined processor designed in Verilog and ARM assembly</td></tr>
+<tr><td width="260">Operating systems</td><td width="560">Systems programming in C on the Selfie educational platform</td></tr>
+<tr><td width="260">Statistics study</td><td width="560">Survey of ~300 UTEC students (1st to 5th term) on entertainment platforms and media, analyzed in R</td></tr>
+</table>
+
+## 🏗️ Architecture
+
+<table>
+<tr><td width="260">Serverless</td><td width="560">AWS Lambda, API Gateway, DynamoDB, S3</td></tr>
+<tr><td width="260">Microservices</td><td width="560">Independent services per domain entity, with dev, test and prod stages</td></tr>
+<tr><td width="260">Data pipelines</td><td width="560">AWS Glue, Athena, Apache Airflow</td></tr>
+<tr><td width="260">Polyglot persistence</td><td width="560">MongoDB, Cassandra and Neo4j, each for what it does best</td></tr>
+<tr><td width="260">Parallel computing</td><td width="560">MPI and OpenMP</td></tr>
+</table>
+
 ## 🛠️ Tech Stack
 
-<img src="assets/stack.svg" width="880" alt="TypeScript, JavaScript, Python, Java, C++, React, Next.js, Astro, Vite, Tailwind CSS, React Native, Expo, TanStack Query, Zustand, Node.js, Fastify, FastAPI, Spring, Express, Claude, OpenAI, PyTorch, Hugging Face, scikit-learn, OpenCV, PostgreSQL, Supabase, MongoDB, Cassandra, MySQL, Neo4j, Airflow, pandas, AWS, Google Cloud, Vercel, Docker, Terraform, GitHub Actions, Vitest, Jest, Playwright, pytest, Sentry" />
+<img src="assets/stack.svg" width="880" alt="TypeScript, JavaScript, Python, Java, C++, React, Next.js, Astro, Vite, Tailwind CSS, React Native, Expo, TanStack Query, Zustand, Node.js, Fastify, FastAPI, Spring, Express, Claude, OpenAI, PyTorch, Hugging Face, scikit-learn, OpenCV, PostgreSQL, Supabase, MongoDB, DynamoDB, Cassandra, MySQL, Neo4j, Airflow, pandas, AWS, Google Cloud, Vercel, Railway, Docker, Terraform, GitHub Actions, Sentry, Vitest, Jest, Playwright, pytest" />
+
+**Also worked with**
+
+<img src="assets/also.svg" width="880" alt="C, C#, Unity, Kotlin, R, MATLAB, ARM Assembly, Verilog, Arduino, MQTT, Spark, Hadoop, MPI, OpenMP" />
 
 ## 📜 Certifications
 
