@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Joaquin%20Salinas&fontSize=46&fontColor=ffffff&fontAlignY=36" width="100%" alt="Joaquin Salinas" />
+<img src="assets/header.svg" width="100%" alt="Joaquin Salinas" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=2500&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=Software+Developer;CTO+%40+Valinor;Full-Stack+%26+Mobile;Building+with+AI" alt="Software Developer, CTO @ Valinor, Full-Stack and Mobile, Building with AI" />
+<img src="https://readme-typing-svg.demolab.com/?font=Figtree&weight=600&size=24&duration=2500&pause=900&color=0FA9E8&center=true&vCenter=true&width=520&lines=Software+Developer;CTO+%40+Valinor;Full-Stack+%26+Mobile;Building+with+AI" alt="Software Developer, CTO @ Valinor, Full-Stack and Mobile, Building with AI" />
 
 
 I'm a software developer who likes taking products from an empty repo to production: web, mobile, backend and the AI in between.<br>
@@ -80,8 +80,8 @@ Postman API Fundamentals Student Expert
 
 ## 📊 Activity
 
-<img height="180" src="https://streak-stats.demolab.com/?user=joaquinsalinas06&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joaquinsalinas06&theme=tokyonight&exclude=MDX,TeX,HTML" alt="Repositories per language" />
+<img height="180" src="https://streak-stats.demolab.com/?user=joaquinsalinas06&hide_border=true&background=0D1116&ring=0FA9E8&fire=34B5EB&stroke=2A333C&currStreakNum=FFFFFF&sideNums=34B5EB&currStreakLabel=0FA9E8&sideLabels=D9DEE3&dates=8B95A0" alt="Contribution streak" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joaquinsalinas06&theme=github_dark&exclude=MDX,TeX,HTML" alt="Repositories per language" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaquinsalinas06/joaquinsalinas06/output/snake-dark.svg" />
