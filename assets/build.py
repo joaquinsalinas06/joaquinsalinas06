@@ -30,7 +30,7 @@ def tile(key, name, x, y):
     svg = subprocess.run(["curl", "-sf", "-m", "60", f"https://{host}/icons?i={key}&theme=dark"],
                          capture_output=True, text=True, check=True).stdout
     if len(svg) < 300:  # no logo available: same tile, short text
-        short = name.split()[-1][:6]
+        short = name.split()[-1][:7]
         print("text tile:", name)
         return (f'<rect x="{x}" y="{y}" width="52" height="52" rx="12" fill="#242938"/>'
                 f'<text x="{x + 26}" y="{y + 31}" class="t">{html.escape(short)}</text>')
