@@ -15,7 +15,16 @@ Final-year Computer Science student at UTEC, Lima.
 
 Building **MySchool**, an AI-powered platform for schools: finance, academics, admissions, communications and wellbeing in one place.
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=nextjs,expo,fastify,supabase,claude,gcp,terraform,turborepo&theme=dark" alt="Next.js, Expo, Fastify, Supabase, Claude, Google Cloud, Terraform, Turborepo" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js" title="Next.js" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=expo&theme=dark" width="48" height="48" alt="Expo" title="Expo" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=fastify&theme=dark" width="48" height="48" alt="Fastify" title="Fastify" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=supabase&theme=dark" width="48" height="48" alt="Supabase" title="Supabase" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=claude&theme=dark" width="48" height="48" alt="Claude" title="Claude" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=gcp&theme=dark" width="48" height="48" alt="Google Cloud" title="Google Cloud" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=terraform&theme=dark" width="48" height="48" alt="Terraform" title="Terraform" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=turborepo&theme=dark" width="48" height="48" alt="Turborepo" title="Turborepo" />
+<br>
+<sub>Next.js · Expo · Fastify · Supabase · Claude · Google Cloud · Terraform · Turborepo</sub>
 
 ## 📂 Projects
 
@@ -48,22 +57,72 @@ Building **MySchool**, an AI-powered platform for schools: finance, academics, a
 ## 🛠️ Tech Stack
 
 **Languages**<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,py,java,cpp&theme=dark" alt="TypeScript, JavaScript, Python, Java, C++" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" title="TypeScript" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=py&theme=dark" width="48" height="48" alt="Python" title="Python" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=java&theme=dark" width="48" height="48" alt="Java" title="Java" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=cpp&theme=dark" width="48" height="48" alt="C++" title="C++" />
+<br>
+<sub>TypeScript · JavaScript · Python · Java · C++</sub>
 
 **Frontend & Mobile**<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,astro,vite,tailwind,reactnative,expo,reactquery,zustand&theme=dark" alt="React, Next.js, Astro, Vite, Tailwind CSS, React Native, Expo, TanStack Query, Zustand" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark" width="48" height="48" alt="React" title="React" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js" title="Next.js" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=astro&theme=dark" width="48" height="48" alt="Astro" title="Astro" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=vite&theme=dark" width="48" height="48" alt="Vite" title="Vite" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=reactnative&theme=dark" width="48" height="48" alt="React Native" title="React Native" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=expo&theme=dark" width="48" height="48" alt="Expo" title="Expo" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=reactquery&theme=dark" width="48" height="48" alt="TanStack Query" title="TanStack Query" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=zustand&theme=dark" width="48" height="48" alt="Zustand" title="Zustand" />
+<br>
+<sub>React · Next.js · Astro · Vite · Tailwind CSS · React Native · Expo · TanStack Query · Zustand</sub>
 
 **Backend**<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,fastify,fastapi,spring,express&theme=dark" alt="Node.js, Fastify, FastAPI, Spring, Express" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js" title="Node.js" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=fastify&theme=dark" width="48" height="48" alt="Fastify" title="Fastify" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi&theme=dark" width="48" height="48" alt="FastAPI" title="FastAPI" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=spring&theme=dark" width="48" height="48" alt="Spring" title="Spring" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=express&theme=dark" width="48" height="48" alt="Express" title="Express" />
+<br>
+<sub>Node.js · Fastify · FastAPI · Spring · Express</sub>
 
 **AI & ML**<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,pytorch,huggingface,sklearn,opencv&theme=dark" alt="Claude, OpenAI, PyTorch, Hugging Face, scikit-learn, OpenCV" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=claude&theme=dark" width="48" height="48" alt="Claude" title="Claude" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt&theme=dark" width="48" height="48" alt="OpenAI" title="OpenAI" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch&theme=dark" width="48" height="48" alt="PyTorch" title="PyTorch" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface&theme=dark" width="48" height="48" alt="Hugging Face" title="Hugging Face" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=sklearn&theme=dark" width="48" height="48" alt="scikit-learn" title="scikit-learn" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=opencv&theme=dark" width="48" height="48" alt="OpenCV" title="OpenCV" />
+<br>
+<sub>Claude · OpenAI · PyTorch · Hugging Face · scikit-learn · OpenCV</sub>
 
 **Data**<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,supabase,mongodb,cassandra,mysql,neo4j,airflow,pandas&theme=dark" alt="PostgreSQL, Supabase, MongoDB, Cassandra, MySQL, Neo4j, Airflow, pandas" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=supabase&theme=dark" width="48" height="48" alt="Supabase" title="Supabase" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb&theme=dark" width="48" height="48" alt="MongoDB" title="MongoDB" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=cassandra&theme=dark" width="48" height="48" alt="Cassandra" title="Cassandra" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL" title="MySQL" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=neo4j&theme=dark" width="48" height="48" alt="Neo4j" title="Neo4j" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=airflow&theme=dark" width="48" height="48" alt="Airflow" title="Airflow" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=pandas&theme=dark" width="48" height="48" alt="pandas" title="pandas" />
+<br>
+<sub>PostgreSQL · Supabase · MongoDB · Cassandra · MySQL · Neo4j · Airflow · pandas</sub>
 
 **Cloud, DevOps & Testing**<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=aws,gcp,vercel,docker,terraform,githubactions,vitest,jest,playwright,pytest,sentry&theme=dark" alt="AWS, Google Cloud, Vercel, Docker, Terraform, GitHub Actions, Vitest, Jest, Playwright, pytest, Sentry" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=aws&theme=dark" width="48" height="48" alt="AWS" title="AWS" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=gcp&theme=dark" width="48" height="48" alt="Google Cloud" title="Google Cloud" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=vercel&theme=dark" width="48" height="48" alt="Vercel" title="Vercel" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark" width="48" height="48" alt="Docker" title="Docker" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=terraform&theme=dark" width="48" height="48" alt="Terraform" title="Terraform" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&theme=dark" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=vitest&theme=dark" width="48" height="48" alt="Vitest" title="Vitest" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=jest&theme=dark" width="48" height="48" alt="Jest" title="Jest" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=playwright&theme=dark" width="48" height="48" alt="Playwright" title="Playwright" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=pytest&theme=dark" width="48" height="48" alt="pytest" title="pytest" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=sentry&theme=dark" width="48" height="48" alt="Sentry" title="Sentry" />
+<br>
+<sub>AWS · Google Cloud · Vercel · Docker · Terraform · GitHub Actions · Vitest · Jest · Playwright · pytest · Sentry</sub>
 
 ## 📜 Certifications
 
