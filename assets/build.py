@@ -10,7 +10,7 @@ count = 0
 
 def fetch(url, binary=False):
     # a browser user agent makes Google Fonts answer with woff2
-    return subprocess.run(["curl", "-sf", "-m", "60", "-A", "Mozilla/5.0 Chrome/120", url],
+    return subprocess.run(["curl", "-sf", "-m", "60", "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36", url],
                           capture_output=True, text=not binary, check=True).stdout
 
 
